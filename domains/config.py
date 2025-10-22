@@ -1,0 +1,1 @@
+SIGNAL_TYPE_CONTUP = "conn up 5"
